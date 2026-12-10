@@ -25,6 +25,7 @@ export const CATEGORIES = {
   comedy: "Kulgili",
   auto: "Avto",
   doc: "Hujjatli",
+  movie: "Kino",
 };
 
 export const WORKS = [
@@ -47,6 +48,7 @@ export const WORKS = [
   { id: "sayber-edit", title: "Sayber — sport kiyim brendi uchun reklama", category: "ad", format: "vertical", duration: 13 },
   { id: "neymar-smooth", title: "Neymar — silliq o'tishlar bilan karyera editi", category: "football", format: "portrait", duration: 20 },
   { id: "neymar-brasil", title: "Braziliyaning eng zo'ri kim? — Romariodan Neymargacha", category: "football", format: "portrait", duration: 14 },
+  { id: "uyda-yolgiz", title: "«Uyda yolg'iz» — Kevinning sarguzashtlari", category: "movie", format: "square", duration: 27 },
 ];
 
 const base = import.meta.env.BASE_URL;

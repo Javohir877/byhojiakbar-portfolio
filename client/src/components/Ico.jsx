@@ -15,7 +15,7 @@ const ICONS = { clapper, sparkles, soccer, pin, eye, laugh, mic, megaphone, car,
 
 // Toifa → ikonka
 export const CATEGORY_ICON = {
-  all: "film", football: "soccer", content: "mic", ad: "megaphone", comedy: "laugh", auto: "car", doc: "scroll",
+  all: "film", football: "soccer", content: "mic", ad: "megaphone", comedy: "laugh", auto: "car", doc: "scroll", movie: "clapper",
 };
 
 export default function Ico({ name, size = 18, className = "" }) {
