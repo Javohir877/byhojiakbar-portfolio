@@ -46,6 +46,7 @@ export const WORKS = [
   { id: "comp-47", title: "Neymar — Braziliya, Jahon chempionati 2014", category: "football", format: "portrait", duration: 26 },
   { id: "sayber-edit", title: "Sayber — sport kiyim brendi uchun reklama", category: "ad", format: "vertical", duration: 13 },
   { id: "neymar-smooth", title: "Neymar — silliq o'tishlar bilan karyera editi", category: "football", format: "portrait", duration: 20 },
+  { id: "neymar-brasil", title: "Braziliyaning eng zo'ri kim? — Romariodan Neymargacha", category: "football", format: "portrait", duration: 14 },
 ];
 
 const base = import.meta.env.BASE_URL;
