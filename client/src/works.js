@@ -3,7 +3,7 @@
 //  Yangi video: faylni client/public/videos/ ga qo'ying (nomi.mp4 + nomi.jpg muqova)
 //  va quyidagi ro'yxat OXIRIGA qator qo'shing. Oxirgi qo'shilgan — saytda birinchi.
 //
-//  format:   "vertical" (9:16), "portrait" (3:4), "square" (1:1), "horizontal" (16:9)
+//  format:   "vertical" (9:16), "portrait" (3:4), "square" (1:1), "landscape" (4:3), "horizontal" (16:9)
 //  category: CATEGORIES dagi kalitlardan biri
 //  pinned:   true — doim galereyaning eng boshida turadi
 // ============================================================
@@ -26,6 +26,7 @@ export const CATEGORIES = {
   auto: "Avto",
   doc: "Hujjatli",
   movie: "Kino",
+  sport: "Sport",
 };
 
 export const WORKS = [
@@ -49,6 +50,7 @@ export const WORKS = [
   { id: "neymar-smooth", title: "Neymar — silliq o'tishlar bilan karyera editi", category: "football", format: "portrait", duration: 20 },
   { id: "neymar-brasil", title: "Braziliyaning eng zo'ri kim? — Romariodan Neymargacha", category: "football", format: "portrait", duration: 14 },
   { id: "uyda-yolgiz", title: "«Uyda yolg'iz» — Kevinning sarguzashtlari", category: "movie", format: "square", duration: 27 },
+  { id: "sinadarov", title: "Javohir Sindarov — bolalikdan grossmeysterlikkacha", category: "sport", format: "landscape", duration: 13 },
 ];
 
 const base = import.meta.env.BASE_URL;

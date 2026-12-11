@@ -10,12 +10,13 @@ import megaphone from "../assets/icons/megaphone.png";
 import car from "../assets/icons/car.png";
 import scroll from "../assets/icons/scroll.png";
 import film from "../assets/icons/film.png";
+import chess from "../assets/icons/chess.png";
 
-const ICONS = { clapper, sparkles, soccer, pin, eye, laugh, mic, megaphone, car, scroll, film };
+const ICONS = { clapper, sparkles, soccer, pin, eye, laugh, mic, megaphone, car, scroll, film, chess };
 
 // Toifa → ikonka
 export const CATEGORY_ICON = {
-  all: "film", football: "soccer", content: "mic", ad: "megaphone", comedy: "laugh", auto: "car", doc: "scroll", movie: "clapper",
+  all: "film", football: "soccer", content: "mic", ad: "megaphone", comedy: "laugh", auto: "car", doc: "scroll", movie: "clapper", sport: "chess",
 };
 
 export default function Ico({ name, size = 18, className = "" }) {
