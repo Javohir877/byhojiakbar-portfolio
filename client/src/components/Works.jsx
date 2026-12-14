@@ -10,7 +10,7 @@ function formatViews(n) {
 
 const formatDuration = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
 
-function Card({ work, index, views, onOpen }) {
+function Card({ work, index, views, onOpen, isNew }) {
   const video = useRef(null);
   // Sichqoncha ustiga kelganda ovozsiz oldindan ko'rsatish
   const preview = (on) => {
@@ -37,6 +37,7 @@ function Card({ work, index, views, onOpen }) {
       <img src={posterSrc(work)} alt="" loading="lazy" decoding="async" />
       <video ref={video} muted loop playsInline preload="none" />
       <span className="play" aria-hidden="true" />
+      {isNew && <span className="new-badge">Yangi</span>}
       {work.pinned && <span className="pin"><Ico name="pin" size={16} /><span className="pin-text">Birinchi edit</span></span>}
       {views > 0 && <span className="views"><Ico name="eye" size={14} /> {formatViews(views)}</span>}
       {work.duration && <span className="duration">{formatDuration(work.duration)}</span>}
@@ -60,7 +61,7 @@ function useColumns() {
   return n;
 }
 
-export default function Works({ works, total, filter, onFilter, views, onOpen }) {
+export default function Works({ works, total, filter, onFilter, views, onOpen, newIds }) {
   const n = useColumns();
   // Masonry: ishlar chapdan o'ngga navbat bilan ustunlarga taqsimlanadi,
   // shunda ekrandagi tartib pleyerdagi "keyingi" tartibiga mos keladi
@@ -94,7 +95,7 @@ export default function Works({ works, total, filter, onFilter, views, onOpen })
         {columns.map((col, c) => (
           <div className="col" key={c}>
             {col.map(([w, i]) => (
-              <Card key={w.id} work={w} index={i} views={views[w.id] || 0} onOpen={() => onOpen(w.id)} />
+              <Card key={w.id} work={w} index={i} views={views[w.id] || 0} isNew={newIds?.has(w.id)} onOpen={() => onOpen(w.id)} />
             ))}
           </div>
         ))}
