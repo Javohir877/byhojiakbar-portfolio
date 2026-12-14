@@ -666,15 +666,15 @@ footer { padding-bottom: 120px !important; }
 /* ---------- 6) Kursor ---------- */
 .cursor { position: fixed; left: 0; top: 0; z-index: 300; pointer-events: none; opacity: 0; transition: opacity .2s; }
 .cursor.show { opacity: 1; }
-.cursor.hide { opacity: 0; }
+.cursor.is-hide { opacity: 0; }
 .cursor-ring { position: absolute; left: -16px; top: -16px; width: 32px; height: 32px; border-radius: 50%;
   border: 1.5px solid rgba(185, 166, 255, .7); transition: transform .3s cubic-bezier(.2, .8, .2, 1), background .3s, border-color .3s; }
 .cursor-label { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%) scale(.4); opacity: 0;
   font-family: var(--font-display); font-size: 11px; font-weight: 900; letter-spacing: 2px; color: #fff; transition: transform .3s, opacity .2s; }
-.cursor.link .cursor-ring { transform: scale(1.5); background: rgba(123, 92, 255, .12); border-color: rgba(185, 166, 255, .9); }
-.cursor.card .cursor-ring { transform: scale(2.6); border-color: transparent; background: linear-gradient(135deg, rgba(123, 92, 255, .85), rgba(255, 42, 61, .85));
+.cursor.is-link .cursor-ring { transform: scale(1.5); background: rgba(123, 92, 255, .12); border-color: rgba(185, 166, 255, .9); }
+.cursor.is-card .cursor-ring { transform: scale(2.6); border-color: transparent; background: linear-gradient(135deg, rgba(123, 92, 255, .85), rgba(255, 42, 61, .85));
   box-shadow: 0 0 30px rgba(255, 42, 61, .4); }
-.cursor.card .cursor-label { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+.cursor.is-card .cursor-label { transform: translate(-50%, -50%) scale(1); opacity: 1; }
 .has-cursor:not(.lite) .card { cursor: none; }
 .has-cursor:not(.lite) .card .play::before { display: none; }
 .lite .cursor { display: none; }

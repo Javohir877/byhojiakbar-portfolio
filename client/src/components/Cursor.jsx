@@ -37,7 +37,7 @@ export default function Cursor() {
         : t.closest?.("a, button, input, select, textarea, label, .tl-tracks") ? "link" : "";
       if (m !== mode) {
         mode = m;
-        el.className = `cursor show${m ? " " + m : ""}`;
+        el.className = `cursor show${m ? " is-" + m : ""}`;
       }
     };
     const onLeave = () => el.classList.remove("show");
